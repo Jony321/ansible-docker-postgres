@@ -69,3 +69,24 @@ docker_postgres__directory_volumes:
 docker_postgres__default_env:
   POSTGRES_USER: "{{ docker_postgres__superuser_name }}"
   POSTGRES_PASSWORD: "{{ docker_postgres__superuser_password }}"
+
+docker_postgres__extra_databases: []
+# docker_postgres__extra_databases:
+#   - name: another_db
+#   - name: logs_db
+
+docker_postgres__extra_users: []
+# docker_postgres__extra_users:
+#   - name: readonly_user
+#     pass: "secret"
+#   - name: admin_user
+#     pass: "supersecret"
+#     role_attr_flags: "SUPERUSER,LOGIN"
+
+docker_postgres__extra_privileges: []
+# docker_postgres__extra_privileges:
+#   - database: another_db
+#     roles: readonly_user
+#     privs: "SELECT"
+#     type: table
+#     grant_option: false
